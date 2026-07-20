@@ -1,0 +1,13 @@
+root {
+    --color-primario: #fcbc3b;
+    --color-secundario: #e92f3d;
+    --color-secundario-oscuro: #c81f2b;
+    --color-background-sombra: rgba(233, 47, 61, 0.19);
+    --color-background: #fff6f5;
+    --color-blanco: #ffffff;
+    --color-texto: #1a1a1a;
+    --color-texto-claro: #676767;
+    --color-oscuro: #191919;
+    --color-gris: #eeeeee;
+    --text-default: "Open Sans", sans-serif
+}
