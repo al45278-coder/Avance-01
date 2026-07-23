@@ -10,21 +10,28 @@
     >
 
     <title>Proyecto Final IDAI MA2026</title>
-    <link rel="stylesheet" href="style.css">
-  
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
     <link
         rel="preconnect"
         href="https://fonts.googleapis.com"
     >
+
     <link
         rel="preconnect"
         href="https://fonts.gstatic.com"
         crossorigin
     >
+
     <link
         href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap"
         rel="stylesheet"
     >
+
     <link
         rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
@@ -32,6 +39,7 @@
 </head>
 
 <body>
+
     <header class="menu-principal">
 
         <div class="logo" id="logo">
@@ -46,6 +54,7 @@
         <button
             class="boton-menu"
             id="botonMenu"
+            type="button"
             aria-label="Abrir menú"
         >
             <i class="fa-solid fa-bars"></i>
@@ -53,8 +62,12 @@
 
         <div class="menu-bar" id="menuBar">
 
-            <nav class="enlaces" id="enlaces">
+            <nav class="enlaces">
                 <ul>
+                    <li>
+                        <a href="#menu-productos">Productos</a>
+                    </li>
+
                     <li>
                         <a href="#servicios">Servicios</a>
                     </li>
@@ -108,13 +121,13 @@
         </div>
 
     </header>
+
     <main id="inicio">
 
         <section id="menu-productos">
 
             <div class="contenedor-principal">
 
-                <!-- Botón izquierdo -->
                 <button
                     id="btn-izquierda"
                     class="boton-slider boton-izquierda"
@@ -122,10 +135,11 @@
                     aria-label="Producto anterior"
                 >
                     <i class="fa-solid fa-angle-left"></i>
-                    <span>Izquierda</span>
                 </button>
+
                 <div id="slider">
-                    <article class="contenedor-productos activo">
+
+                    <article class="contenedor-productos">
 
                         <div class="descripcion-productos">
 
@@ -134,6 +148,8 @@
                             </p>
 
                             <h1>Pepperoni</h1>
+
+                            <h2>La favorita de todos</h2>
 
                             <p class="descripcion">
                                 Deliciosa pizza preparada con queso
@@ -159,6 +175,7 @@
                         </div>
 
                     </article>
+
                     <article class="contenedor-productos">
 
                         <div class="descripcion-productos">
@@ -167,7 +184,9 @@
                                 Producto Premium
                             </p>
 
-                            <h2>Especial</h2>
+                            <h1>Especial</h1>
+
+                            <h2>Una combinación deliciosa</h2>
 
                             <p class="descripcion">
                                 Nuestra pizza especial combina queso,
@@ -195,6 +214,7 @@
                     </article>
 
                 </div>
+
                 <button
                     id="btn-derecha"
                     class="boton-slider boton-derecha"
@@ -202,9 +222,12 @@
                     aria-label="Producto siguiente"
                 >
                     <i class="fa-solid fa-angle-right"></i>
-                    <span>Derecha</span>
                 </button>
-                <div class="indicadores-slider" id="indicadoresSlider">
+
+                <div
+                    class="indicadores-slider"
+                    id="indicadoresSlider"
+                >
 
                     <button
                         class="indicador activo"
@@ -222,7 +245,99 @@
 
                 </div>
 
-    </footer>
+            </div>
+
+        </section>
+
+        <section
+            id="servicios"
+            class="seccion-informacion"
+        >
+            <p class="subtitulos">Nuestros servicios</p>
+
+            <h2 class="titulos">
+                Pizza recién preparada
+            </h2>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <i class="fa-solid fa-pizza-slice"></i>
+                    <h3>Ingredientes frescos</h3>
+                    <p>
+                        Preparamos nuestras pizzas con ingredientes
+                        seleccionados y una receta tradicional.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <h3>Entrega a domicilio</h3>
+                    <p>
+                        Llevamos tu pedido de forma rápida hasta la puerta
+                        de tu casa.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <i class="fa-solid fa-store"></i>
+                    <h3>Servicio en sucursal</h3>
+                    <p>
+                        También puedes visitarnos y disfrutar tu pizza
+                        recién salida del horno.
+                    </p>
+                </article>
+
+            </div>
+        </section>
+
+        <section
+            id="equipo"
+            class="seccion-equipo"
+        >
+            <div>
+                <p class="subtitulos">Nuestro equipo</p>
+
+                <h2 class="titulos">
+                    Hecho con dedicación
+                </h2>
+
+                <p>
+                    Nuestro equipo trabaja todos los días para ofrecerte
+                    pizzas con buen sabor, calidad y excelente servicio.
+                </p>
+            </div>
+        </section>
+
+        <section
+            id="contacto"
+            class="seccion-contacto"
+        >
+            <p class="subtitulos">Contacto</p>
+
+            <h2 class="titulos">
+                Realiza tu pedido
+            </h2>
+
+            <p>
+                Teléfono: 81 0000 0000
+            </p>
+
+            <p>
+                Horario: lunes a domingo de 12:00 p. m. a 11:00 p. m.
+            </p>
+
+            <button
+                class="btn"
+                id="btnContacto"
+                type="button"
+            >
+                Contactar
+            </button>
+        </section>
+
+    </main>
+
     <script src="script.js"></script>
 
 </body>
