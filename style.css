@@ -1,9 +1,13 @@
 :root {
     --amarillo: #fcbc3b;
     --rojo: #e92f3d;
-    --blanco: #ffffff;
-    --oscuro: #222222;
-    --gris: #666666;
+    --blanco: #fff;
+    --oscuro: #222;
+    --gris: #666;
+
+    --color-primario: var(--rojo);
+    --color-secundario: var(--amarillo);
+    --color-texto: var(--gris);
 }
 
 * {
@@ -28,16 +32,13 @@ body {
     height: 80px;
     padding: 10px 6%;
     background: var(--blanco);
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-
     position: sticky;
     top: 0;
     z-index: 1000;
+    box-shadow: 0 2px 8px #0002;
 }
 
 .logo {
@@ -51,14 +52,18 @@ body {
     object-fit: contain;
 }
 
-.menu-bar {
+.menu-bar,
+.enlaces ul,
+.sociales {
     display: flex;
     align-items: center;
+}
+
+.menu-bar {
     gap: 35px;
 }
 
 .enlaces ul {
-    display: flex;
     gap: 25px;
     list-style: none;
 }
@@ -74,19 +79,16 @@ body {
 }
 
 .sociales {
-    display: flex;
     gap: 10px;
 }
 
 .sociales a {
     width: 32px;
     height: 32px;
-    border-radius: 50%;
-
     background: var(--rojo);
     color: var(--blanco);
+    border-radius: 50%;
     text-decoration: none;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -98,7 +100,7 @@ body {
 
 .boton-menu {
     display: none;
-    border: none;
+    border: 0;
     background: transparent;
     color: var(--rojo);
     font-size: 27px;
@@ -110,19 +112,17 @@ body {
 .btn {
     margin-top: 20px;
     padding: 13px 25px;
-
-    border: none;
+    border: 0;
     border-radius: 5px;
-
     background: var(--rojo);
     color: var(--blanco);
-
     font-weight: bold;
     text-transform: uppercase;
     cursor: pointer;
 }
 
-.btn:hover {
+.btn:hover,
+.boton-slider:hover {
     background: var(--amarillo);
 }
 
@@ -134,11 +134,9 @@ body {
 
 .contenedor-principal {
     min-height: calc(100vh - 80px);
-    position: relative;
-
     display: flex;
     align-items: center;
-
+    position: relative;
     overflow: hidden;
 }
 
@@ -153,7 +151,6 @@ body {
     min-width: 100%;
     min-height: calc(100vh - 80px);
     padding: 50px 10%;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -166,13 +163,11 @@ body {
 
 .etiqueta-producto {
     display: inline-block;
-    padding: 7px 12px;
     margin-bottom: 12px;
-
-    border-radius: 20px;
+    padding: 7px 12px;
     background: var(--rojo);
     color: var(--blanco);
-
+    border-radius: 20px;
     font-size: 13px;
     font-weight: bold;
 }
@@ -209,30 +204,21 @@ body {
     transform: scale(1.05);
 }
 
-/* FLECHAS */
+/* FLECHAS E INDICADORES */
 
 .boton-slider {
     width: 45px;
     height: 65px;
-
-    border: none;
+    border: 0;
     border-radius: 5px;
-
     background: var(--rojo);
     color: var(--blanco);
-
     font-size: 28px;
     cursor: pointer;
-
     position: absolute;
     top: 50%;
     z-index: 10;
-
     transform: translateY(-50%);
-}
-
-.boton-slider:hover {
-    background: var(--amarillo);
 }
 
 .boton-izquierda {
@@ -243,26 +229,20 @@ body {
     right: 20px;
 }
 
-/* INDICADORES */
-
 .indicadores-slider {
     display: flex;
     gap: 8px;
-
     position: absolute;
     bottom: 25px;
     left: 50%;
-
     transform: translateX(-50%);
 }
 
 .indicador {
     width: 13px;
     height: 13px;
-
     border: 2px solid var(--rojo);
     border-radius: 50%;
-
     background: transparent;
     cursor: pointer;
 }
@@ -271,7 +251,7 @@ body {
     background: var(--rojo);
 }
 
-/* SECCIONES */
+/* TÍTULOS */
 
 .titulos {
     margin-top: 8px;
@@ -289,6 +269,126 @@ body {
     text-transform: uppercase;
 }
 
+/* SERVICIOS */
+
+#servicios {
+    min-height: 100vh;
+    padding: 40px;
+    background: var(--blanco);
+}
+
+.servicios-tiulos,
+.servicios-titulos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.servicios-container {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 30px;
+    grid-template-areas:
+        "ingredientes imagen rapidez"
+        "calidad imagen delivery";
+}
+
+.ingredientes {
+    grid-area: ingredientes;
+}
+
+.calidad {
+    grid-area: calidad;
+}
+
+.rapidez {
+    grid-area: rapidez;
+}
+
+.delivery {
+    grid-area: delivery;
+}
+
+.imagen-central {
+    grid-area: imagen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.imagen-central:hover {
+    transform: scale(1.1);
+}
+
+.imagen-central img {
+    width: 100%;
+    max-height: 500px;
+    object-fit: contain;
+}
+
+.items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.items span {
+    width: 95px;
+    height: 95px;
+    padding: 20px;
+    color: var(--color-secundario);
+    font-size: 40px;
+    text-align: center;
+    border: 5px double #dedede;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+
+.items span:hover {
+    background: var(--color-secundario);
+    color: #fff;
+}
+
+.ingredientes span,
+.calidad span {
+    color: var(--color-primario);
+}
+
+.ingredientes span:hover,
+.calidad span:hover {
+    background: var(--color-primario);
+    color: #fff;
+}
+
+.titulo-item {
+    margin-top: 15px;
+    color: var(--oscuro);
+    font-size: 15px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.texto-item {
+    margin-top: 8px;
+    padding: 0 20px;
+    color: var(--color-texto);
+    font-size: 14px;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+}
+
+/* OTRAS SECCIONES */
+
 .seccion-informacion,
 .seccion-contacto {
     padding: 80px 8%;
@@ -305,11 +405,9 @@ body {
 .tarjeta {
     width: 30%;
     padding: 30px 20px;
-
-    border-radius: 8px;
     background: var(--blanco);
-
-    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #0002;
 }
 
 .tarjeta i {
@@ -334,16 +432,13 @@ body {
     color: var(--blanco);
 }
 
-.seccion-equipo p:last-child {
+.seccion-equipo p:last-child,
+.seccion-contacto p {
     margin-top: 20px;
 }
 
 .seccion-contacto {
     background: #fff8eb;
-}
-
-.seccion-contacto p {
-    margin-top: 10px;
 }
 
 footer {
@@ -353,8 +448,9 @@ footer {
     text-align: center;
 }
 
-@media screen and (max-width: 800px) {
+/* CELULARES */
 
+@media (max-width: 800px) {
     .boton-menu {
         display: block;
     }
@@ -363,10 +459,8 @@ footer {
         width: 100%;
         padding: 25px;
         background: var(--blanco);
-
         display: none;
         flex-direction: column;
-
         position: absolute;
         top: 80px;
         left: 0;
@@ -378,7 +472,6 @@ footer {
 
     .enlaces ul {
         flex-direction: column;
-        text-align: center;
     }
 
     .contenedor-productos {
@@ -398,6 +491,25 @@ footer {
 
     .imagen-productos img {
         max-height: 300px;
+    }
+
+    #servicios {
+        padding: 50px 20px;
+    }
+
+    .servicios-container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "ingredientes"
+            "calidad"
+            "imagen"
+            "rapidez"
+            "delivery";
+    }
+
+    .imagen-central {
+        max-width: 350px;
+        margin: auto;
     }
 
     .tarjetas {
